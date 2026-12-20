@@ -1,0 +1,53 @@
+product_id,product_name,category,unit_price,weight_kg
+PROD0001,Wireless Headphones,Electronics,6311.97,3.91
+PROD0002,Bluetooth Speaker,Electronics,17911.32,3.7
+PROD0003,Wireless Mouse,Electronics,824.18,2.5
+PROD0004,USB Keyboard,Electronics,10348.27,2.1
+PROD0005,Power Bank,Electronics,16733.42,3.08
+PROD0006,Smart Watch,Electronics,14015.43,2.88
+PROD0007,LED Monitor,Electronics,24917.13,4.49
+PROD0008,Web Camera,Electronics,9054.54,3.74
+PROD0009,Laptop Stand,Electronics,7942.93,2.0
+PROD0010,USB Hub,Electronics,18143.59,2.66
+PROD0011,Electric Kettle,Home Appliances,13577.55,14.31
+PROD0012,Mixer Grinder,Home Appliances,12670.81,3.68
+PROD0013,Table Fan,Home Appliances,13504.0,4.87
+PROD0014,Room Heater,Home Appliances,10940.89,11.64
+PROD0015,Air Purifier,Home Appliances,11064.8,14.73
+PROD0016,Vacuum Cleaner,Home Appliances,15121.21,5.15
+PROD0017,Induction Cooktop,Home Appliances,7007.15,5.23
+PROD0018,Toaster,Home Appliances,12977.92,2.77
+PROD0019,Water Purifier,Home Appliances,1582.87,1.76
+PROD0020,Steam Iron,Home Appliances,5824.75,14.22
+PROD0021,Printer Paper Pack,Office Supplies,7672.54,15.08
+PROD0022,Office Chair,Office Supplies,1275.92,0.34
+PROD0023,Desk Organizer,Office Supplies,3447.85,9.63
+PROD0024,Notebook Set,Office Supplies,4121.44,19.31
+PROD0025,Whiteboard,Office Supplies,3067.12,17.25
+PROD0026,Stapler,Office Supplies,1413.34,1.4
+PROD0027,File Folder Pack,Office Supplies,5926.37,11.58
+PROD0028,Desk Lamp,Office Supplies,8253.09,3.12
+PROD0029,Pen Set,Office Supplies,9743.15,18.99
+PROD0030,Calculator,Office Supplies,1067.91,5.04
+PROD0031,Cotton T-Shirt,Fashion,4597.16,2.14
+PROD0032,Formal Shirt,Fashion,4890.18,3.13
+PROD0033,Running Shoes,Fashion,6272.84,1.96
+PROD0034,Backpack,Fashion,7295.48,1.56
+PROD0035,Leather Wallet,Fashion,4831.64,2.2
+PROD0036,Sports Jacket,Fashion,4678.45,0.4
+PROD0037,Casual Jeans,Fashion,7692.84,0.59
+PROD0038,Travel Bag,Fashion,6173.08,3.17
+PROD0039,Wrist Watch,Fashion,2337.78,0.5
+PROD0040,Sunglasses,Fashion,2146.96,2.8
+PROD0041,Study Table,Furniture,5961.18,19.3
+PROD0042,Bookshelf,Furniture,21147.08,21.45
+PROD0043,Dining Chair,Furniture,2430.24,15.08
+PROD0044,Coffee Table,Furniture,9557.47,35.09
+PROD0045,Storage Cabinet,Furniture,3528.62,13.17
+PROD0046,Office Desk,Furniture,9039.81,32.69
+PROD0047,Bedside Table,Furniture,18309.0,33.14
+PROD0048,Shoe Rack,Furniture,7137.85,9.02
+PROD0049,Folding Chair,Furniture,7907.07,10.21
+PROD0050,TV Unit,Furniture,9070.53,9.98
+PROD0051,Smart LED Desk Lamp,"Lamp,Office Supplies",2499.00,0.85
+PROD0052,Ergonomic Laptop Stand,Office Supplies,1899.00,1.20

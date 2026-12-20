@@ -1,0 +1,501 @@
+inventory_id,warehouse_id,warehouse_name,warehouse_city,warehouse_state,product_id,stock_quantity,reserved_quantity,reorder_level,last_updated
+INV00001,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0001,60,5,50.0,2026-11-26
+INV00002,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0002,413,26,100.0,2026-11-16
+INV00003,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0003,177,14,20.0,2026-12-01
+INV00004,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0004,382,9,75.0,2026-11-15
+INV00005,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0005,169,16,100.0,2026-11-30
+INV00006,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0006,254,2,100.0,2026-12-14
+INV00007,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0007,485,13,50.0,2026-11-26
+INV00008,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0008,158,0,20.0,2026-12-08
+INV00009,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0009,375,26,100.0,2026-11-27
+INV00010,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0010,40,24,50.0,2026-11-27
+INV00011,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0011,-5,24,30.0,2026-11-30
+INV00012,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0012,295,20,75.0,2026-11-16
+INV00013,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0013,172,5,100.0,2026-12-02
+INV00014,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0014,355,26,75.0,2026-12-13
+INV00015,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0015,270,11,75.0,2026-12-05
+INV00016,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0016,194,21,20.0,2026-11-18
+INV00017,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0017,112,10,75.0,2026-11-23
+INV00018,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0018,283,9,75.0,2026-11-19
+INV00019,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0019,419,17,20.0,2026-12-01
+INV00020,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0020,75,10,50.0,2026-12-05
+INV00021,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0021,89,24,75.0,2026-11-18
+INV00022,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0022,293,26,20.0,2026-11-24
+INV00023,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0023,475,17,75.0,2026-12-02
+INV00024,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0024,57,6,100.0,2026-12-04
+INV00025,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0025,348,24,75.0,2026-11-25
+INV00026,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0026,256,24,,2026-12-09
+INV00027,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0027,166,17,30.0,2026-11-16
+INV00028,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0028,177,14,75.0,2026-12-12
+INV00029,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0029,44,20,100.0,2026-11-20
+INV00030,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0030,152,22,30.0,2026-12-06
+INV00031,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0031,312,0,100.0,2026-12-02
+INV00032,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0032,77,7,20.0,2026-12-01
+INV00033,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0033,90,20,30.0,2026-11-30
+INV00034,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0034,396,9,100.0,2026-11-23
+INV00035,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0035,169,13,75.0,2026-11-30
+INV00036,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0036,154,14,100.0,2026-12-11
+INV00037,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0037,226,6,100.0,2026-11-29
+INV00038,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0038,412,28,30.0,2026-11-18
+INV00039,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0039,65,8,75.0,2026-12-05
+INV00040,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0040,433,16,50.0,2026-11-19
+INV00041,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0041,31,9,50.0,2026-11-19
+INV00042,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0042,330,18,75.0,2026-11-18
+INV00043,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0043,106,14,100.0,2026-11-30
+INV00044,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0044,206,10,100.0,2026-11-21
+INV00045,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0045,308,12,75.0,2026-11-16
+INV00046,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0046,194,27,30.0,2026-11-23
+INV00047,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0047,152,18,75.0,2026-12-08
+INV00048,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0048,468,24,75.0,2026-12-14
+INV00049,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0049,192,23,75.0,2026-11-23
+INV00050,WH001,Mumbai Distribution Centre,Mumbai,Maharashtra,PROD0050,497,25,75.0,2026-12-03
+INV00051,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0001,369,25,30.0,2026-11-30
+INV00052,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0002,48,4,100.0,2026-11-15
+INV00053,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0003,332,10,20.0,2026-11-18
+INV00054,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0004,462,14,20.0,2026-11-29
+INV00055,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0005,496,14,20.0,2026-11-22
+INV00056,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0006,103,13,30.0,2026-12-13
+INV00057,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0007,270,25,50.0,2026-12-05
+INV00058,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0008,349,22,75.0,2026-11-25
+INV00059,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0009,71,27,50.0,2026-11-18
+INV00060,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0010,375,27,100.0,2026-12-03
+INV00061,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0011,192,20,75.0,2026-11-18
+INV00062,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0012,307,1,100.0,2026-12-13
+INV00063,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0013,150,20,50.0,2026-12-08
+INV00064,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0014,412,2,75.0,2026-12-12
+INV00065,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0015,419,20,20.0,2026-12-01
+INV00066,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0016,115,22,50.0,2026-11-17
+INV00067,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0017,44,1,50.0,2026-11-20
+INV00068,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0018,58,9,50.0,2026-12-04
+INV00069,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0019,250,4,30.0,2026-11-29
+INV00070,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0020,240,18,30.0,2026-12-10
+INV00071,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0021,119,2,100.0,2026-11-18
+INV00072,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0022,225,19,30.0,2026-11-30
+INV00073,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0023,497,18,30.0,2026-12-08
+INV00074,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0024,266,20,50.0,2026-12-01
+INV00075,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0025,160,21,20.0,2026-11-17
+INV00076,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0026,441,14,50.0,2026-11-24
+INV00077,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0027,309,5,20.0,2026-12-01
+INV00078,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0028,206,18,50.0,2026-11-25
+INV00079,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0029,247,22,50.0,2026-12-01
+INV00080,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0030,462,9,30.0,2026-12-03
+INV00081,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0031,466,15,20.0,2026-12-08
+INV00082,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0032,225,18,50.0,2026-11-27
+INV00083,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0033,181,22,50.0,2026-12-15
+INV00084,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0034,454,21,75.0,2026-12-07
+INV00085,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0035,34,18,20.0,2026-11-16
+INV00086,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0036,340,23,75.0,2026-11-19
+INV00087,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0037,492,28,50.0,2026-11-21
+INV00088,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0038,439,7,100.0,2026-11-20
+INV00089,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0039,210,7,30.0,2026-11-26
+INV00090,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0040,158,21,30.0,2026-11-25
+INV00091,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0041,79,28,20.0,2026-12-06
+INV00092,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0042,433,14,20.0,2026-11-27
+INV00093,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0043,216,23,30.0,2026-12-13
+INV00094,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0044,495,9,50.0,2026-11-22
+INV00095,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0045,242,5,30.0,2026-12-11
+INV00096,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0046,432,17,50.0,2026-11-29
+INV00097,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0047,286,29,50.0,2026-11-19
+INV00098,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0048,114,8,75.0,2026-11-15
+INV00099,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0049,442,9,50.0,2026-11-20
+INV00100,WH002,Pune Distribution Centre,Pune,Maharashtra,PROD0050,88,14,20.0,2026-12-11
+INV00101,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0001,416,30,30.0,2026-11-18
+INV00102,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0002,376,23,75.0,2026-11-15
+INV00103,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0003,463,25,100.0,2026-12-04
+INV00104,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0004,76,25,75.0,2026-12-15
+INV00105,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0005,165,17,20.0,2026-12-01
+INV00106,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0006,218,21,50.0,2026-11-27
+INV00107,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0007,225,26,50.0,2026-12-12
+INV00108,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0008,375,7,75.0,2026-12-15
+INV00109,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0009,347,28,100.0,2026-12-05
+INV00110,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0010,498,19,30.0,2026-11-25
+INV00111,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0011,62,20,75.0,2026-11-16
+INV00112,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0012,388,9,75.0,2026-12-12
+INV00113,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0013,101,1,20.0,2026-12-06
+INV00114,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0014,282,3,20.0,2026-12-08
+INV00115,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0015,484,17,30.0,2026-12-03
+INV00116,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0016,262,11,100.0,2026-12-02
+INV00117,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0017,330,23,30.0,2026-11-17
+INV00118,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0018,242,20,20.0,2026-11-19
+INV00119,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0019,280,19,75.0,2026-11-15
+INV00120,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0020,173,1,50.0,2026-12-09
+INV00121,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0021,257,14,30.0,2026-11-18
+INV00122,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0022,215,3,50.0,2026-11-28
+INV00123,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0023,491,20,50.0,2026-12-14
+INV00124,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0024,233,8,30.0,2026-11-15
+INV00125,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0025,92,30,75.0,2026-12-13
+INV00126,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0026,369,6,100.0,2026-12-15
+INV00127,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0027,55,25,50.0,2026-12-08
+INV00128,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0028,94,25,100.0,2026-12-09
+INV00129,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0029,65,26,100.0,2026-12-09
+INV00130,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0030,330,6,30.0,2026-12-05
+INV00131,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0031,426,4,100.0,2026-12-15
+INV00132,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0032,171,27,30.0,2026-12-11
+INV00133,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0033,306,8,30.0,2026-12-12
+INV00134,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0034,368,27,20.0,2026-12-11
+INV00135,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0035,37,11,30.0,2026-11-27
+INV00136,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0036,195,0,30.0,2026-12-07
+INV00137,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0037,56,4,75.0,2026-11-29
+INV00138,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0038,88,23,20.0,2026-11-30
+INV00139,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0039,259,24,50.0,2026-11-29
+INV00140,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0040,333,3,75.0,2026-11-29
+INV00141,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0041,143,30,100.0,2026-12-14
+INV00142,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0042,402,25,100.0,2026-12-06
+INV00143,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0043,264,20,20.0,2026-12-14
+INV00144,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0044,275,27,75.0,2026-12-02
+INV00145,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0045,381,3,75.0,2026-11-23
+INV00146,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0046,495,14,20.0,2026-11-17
+INV00147,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0047,71,10,100.0,2026-12-11
+INV00148,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0048,63,4,50.0,2026-11-26
+INV00149,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0049,354,18,100.0,2026-11-23
+INV00150,WH003,Nashik Distribution Centre,Nashik,Maharashtra,PROD0050,196,12,100.0,2026-11-29
+INV00151,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0001,180,14,100.0,2026-11-26
+INV00152,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0002,250,3,20.0,2026-11-18
+INV00153,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0003,365,20,100.0,2026-11-22
+INV00154,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0004,473,6,75.0,2026-12-01
+INV00155,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0005,484,7,75.0,2026-12-05
+INV00156,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0006,453,14,75.0,2026-12-02
+INV00157,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0007,403,3,50.0,2026-12-02
+INV00158,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0008,190,21,50.0,2026-12-04
+INV00159,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0009,108,21,75.0,2026-12-13
+INV00160,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0010,76,26,20.0,2026-12-13
+INV00161,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0011,251,3,50.0,2026-11-20
+INV00162,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0012,96,17,20.0,2026-11-27
+INV00163,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0013,317,17,50.0,2026-11-24
+INV00164,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0014,92,13,50.0,2026-11-18
+INV00165,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0015,370,30,75.0,2026-11-18
+INV00166,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0016,498,23,20.0,2026-11-15
+INV00167,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0017,177,19,50.0,2026-12-04
+INV00168,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0018,83,18,100.0,2026-12-09
+INV00169,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0019,109,21,75.0,2026-12-08
+INV00170,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0020,463,3,50.0,2026-11-18
+INV00171,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0021,314,11,20.0,2026-11-21
+INV00172,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0022,172,18,30.0,2026-11-20
+INV00173,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0023,249,27,100.0,2026-11-21
+INV00174,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0024,449,19,100.0,2026-11-24
+INV00175,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0025,359,17,20.0,2026-11-26
+INV00176,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0026,366,26,50.0,2026-12-15
+INV00177,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0027,122,8,50.0,2026-11-16
+INV00178,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0028,203,11,20.0,2026-12-10
+INV00179,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0029,475,4,100.0,2026-11-24
+INV00180,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0030,235,2,30.0,2026-11-22
+INV00181,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0031,354,0,20.0,2026-11-22
+INV00182,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0032,301,6,75.0,2026-12-02
+INV00183,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0033,262,10,30.0,2026-12-04
+INV00184,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0034,189,23,50.0,2026-11-21
+INV00185,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0035,320,19,20.0,2026-11-17
+INV00186,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0036,56,4,30.0,2026-11-21
+INV00187,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0037,346,1,20.0,2026-12-07
+INV00188,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0038,256,21,75.0,2026-11-30
+INV00189,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0039,340,14,75.0,2026-12-07
+INV00190,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0040,140,24,100.0,2026-12-12
+INV00191,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0041,206,13,20.0,2026-12-06
+INV00192,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0042,377,21,100.0,2026-11-30
+INV00193,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0043,299,21,50.0,2026-12-14
+INV00194,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0044,142,12,100.0,2026-12-14
+INV00195,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0045,33,6,50.0,2026-11-15
+INV00196,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0046,138,24,30.0,2026-11-21
+INV00197,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0047,160,9,50.0,2026-12-12
+INV00198,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0048,33,15,75.0,2026-12-10
+INV00199,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0049,96,12,100.0,2026-11-23
+INV00200,WH004,Nagpur Distribution Centre,Nagpur,Maharashtra,PROD0050,147,16,100.0,2026-11-19
+INV00201,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0001,372,25,50.0,2026-12-13
+INV00202,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0002,233,27,20.0,2026-12-02
+INV00203,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0003,39,14,20.0,2026-11-18
+INV00204,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0004,190,18,75.0,2026-11-27
+INV00205,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0005,237,22,75.0,2026-12-06
+INV00206,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0006,88,12,20.0,2026-11-15
+INV00207,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0007,196,5,100.0,2026-12-01
+INV00208,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0008,455,22,50.0,2026-12-13
+INV00209,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0009,253,27,20.0,2026-12-08
+INV00210,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0010,253,18,75.0,2026-11-29
+INV00211,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0011,70,12,50.0,2026-11-22
+INV00212,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0012,203,7,50.0,2026-11-21
+INV00213,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0013,116,2,100.0,2026-11-25
+INV00214,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0014,88,16,100.0,2026-12-09
+INV00215,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0015,493,24,50.0,2026-12-04
+INV00216,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0016,402,30,30.0,2026-12-08
+INV00217,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0017,82,4,50.0,2026-12-09
+INV00218,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0018,118,19,30.0,2026-11-21
+INV00219,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0019,418,20,20.0,2026-12-10
+INV00220,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0020,425,20,75.0,2026-12-01
+INV00221,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0021,416,18,100.0,2026-12-01
+INV00222,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0022,378,29,100.0,2026-11-25
+INV00223,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0023,355,19,50.0,2026-11-18
+INV00224,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0024,351,10,30.0,2026-12-01
+INV00225,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0025,64,15,75.0,2026-11-25
+INV00226,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0026,185,25,50.0,2026-11-27
+INV00227,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0027,58,11,100.0,2026-12-13
+INV00228,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0028,188,14,75.0,2026-12-14
+INV00229,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0029,59,11,50.0,2026-12-13
+INV00230,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0030,360,27,20.0,2026-11-26
+INV00231,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0031,334,16,75.0,2026-12-01
+INV00232,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0032,327,17,20.0,2026-12-01
+INV00233,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0033,495,25,100.0,2026-11-25
+INV00234,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0034,126,10,100.0,2026-11-30
+INV00235,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0035,286,4,20.0,2026-12-01
+INV00236,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0036,82,25,50.0,2026-11-23
+INV00237,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0037,73,16,30.0,2026-12-14
+INV00238,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0038,156,22,75.0,2026-12-01
+INV00239,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0039,298,16,100.0,2026-12-10
+INV00240,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0040,216,11,50.0,2026-12-03
+INV00241,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0041,239,24,50.0,2026-11-24
+INV00242,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0042,336,1,50.0,2026-12-13
+INV00243,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0043,198,3,100.0,2026-11-24
+INV00244,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0044,227,9,50.0,2026-11-22
+INV00245,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0045,466,21,100.0,2026-11-18
+INV00246,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0046,106,10,20.0,2026-11-27
+INV00247,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0047,369,4,50.0,2026-12-06
+INV00248,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0048,365,22,75.0,2026-12-11
+INV00249,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0049,334,22,20.0,2026-12-06
+INV00250,WH005,Delhi Distribution Centre,Delhi,Delhi,PROD0050,316,12,50.0,2026-11-19
+INV00251,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0001,95,21,100.0,2026-12-13
+INV00252,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0002,360,21,75.0,2026-11-29
+INV00253,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0003,215,0,50.0,2026-12-06
+INV00254,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0004,122,30,30.0,2026-12-05
+INV00255,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0005,422,15,30.0,2026-12-08
+INV00256,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0006,100,4,20.0,2026-12-06
+INV00257,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0007,462,25,20.0,2026-11-29
+INV00258,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0008,424,17,100.0,2026-12-14
+INV00259,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0009,368,10,100.0,2026-12-11
+INV00260,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0010,335,12,30.0,2026-12-10
+INV00261,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0011,122,26,100.0,2026-11-20
+INV00262,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0012,492,5,75.0,2026-12-14
+INV00263,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0013,240,11,30.0,2026-12-01
+INV00264,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0014,342,9,75.0,2026-12-08
+INV00265,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0015,303,7,50.0,2026-11-15
+INV00266,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0016,444,25,75.0,2026-11-17
+INV00267,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0017,457,6,50.0,2026-11-24
+INV00268,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0018,322,14,75.0,2026-11-21
+INV00269,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0019,174,24,75.0,2026-11-29
+INV00270,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0020,300,13,30.0,2026-11-19
+INV00271,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0021,132,25,100.0,2026-12-11
+INV00272,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0022,476,8,20.0,2026-11-25
+INV00273,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0023,276,27,50.0,2026-11-28
+INV00274,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0024,82,22,100.0,2026-11-18
+INV00275,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0025,93,9,20.0,2026-11-21
+INV00276,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0026,112,8,75.0,2026-11-17
+INV00277,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0027,292,4,75.0,2026-12-13
+INV00278,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0028,496,7,75.0,2026-11-17
+INV00279,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0029,208,29,20.0,2026-12-02
+INV00280,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0030,57,12,100.0,2026-12-04
+INV00281,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0031,150,12,20.0,2026-12-04
+INV00282,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0032,144,0,50.0,2026-11-16
+INV00283,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0033,80,26,50.0,2026-11-20
+INV00284,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0034,104,4,20.0,2026-12-06
+INV00285,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0035,499,26,75.0,2026-11-23
+INV00286,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0036,455,4,75.0,2026-12-01
+INV00287,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0037,345,0,20.0,2026-12-15
+INV00288,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0038,161,6,30.0,2026-11-28
+INV00289,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0039,402,19,100.0,2026-12-02
+INV00290,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0040,86,24,50.0,2026-12-08
+INV00291,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0041,184,3,20.0,2026-12-08
+INV00292,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0042,244,20,100.0,2026-12-01
+INV00293,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0043,62,3,75.0,2026-11-26
+INV00294,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0044,304,0,100.0,2026-11-27
+INV00295,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0045,153,22,30.0,2026-12-06
+INV00296,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0046,249,0,100.0,2026-12-04
+INV00297,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0047,153,18,75.0,2026-12-10
+INV00298,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0048,370,21,20.0,2026-11-29
+INV00299,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0049,214,2,100.0,2026-11-28
+INV00300,WH006,Jaipur Distribution Centre,Jaipur,Rajasthan,PROD0050,289,25,100.0,2026-11-28
+INV00301,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0001,40,12,75.0,2026-12-14
+INV00302,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0002,355,12,50.0,2026-12-07
+INV00303,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0003,412,0,50.0,2026-11-20
+INV00304,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0004,64,11,30.0,2026-11-22
+INV00305,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0005,366,20,20.0,2026-11-21
+INV00306,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0006,327,23,50.0,2026-12-11
+INV00307,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0007,52,11,100.0,2026-12-05
+INV00308,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0008,446,20,30.0,2026-11-19
+INV00309,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0009,428,21,75.0,2026-11-23
+INV00310,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0010,275,20,30.0,2026-11-20
+INV00311,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0011,99,2,75.0,2026-12-14
+INV00312,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0012,180,6,20.0,2026-11-20
+INV00313,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0013,132,28,20.0,2026-12-05
+INV00314,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0014,188,16,75.0,2026-11-19
+INV00315,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0015,308,15,50.0,2026-12-14
+INV00316,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0016,415,20,30.0,2026-12-06
+INV00317,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0017,212,27,20.0,2026-11-18
+INV00318,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0018,365,10,50.0,2026-12-12
+INV00319,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0019,439,11,75.0,2026-11-17
+INV00320,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0020,234,23,75.0,2026-11-17
+INV00321,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0021,227,10,30.0,2026-11-30
+INV00322,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0022,384,15,50.0,2026-11-16
+INV00323,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0023,438,16,50.0,2026-11-20
+INV00324,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0024,72,23,75.0,2026-12-13
+INV00325,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0025,250,19,30.0,2026-11-28
+INV00326,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0026,180,10,20.0,2026-12-13
+INV00327,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0027,197,21,50.0,2026-12-06
+INV00328,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0028,258,19,75.0,2026-12-10
+INV00329,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0029,383,14,50.0,2026-12-01
+INV00330,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0030,51,23,50.0,2026-11-26
+INV00331,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0031,252,8,20.0,2026-12-13
+INV00332,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0032,373,20,75.0,2026-12-04
+INV00333,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0033,292,25,30.0,2026-11-15
+INV00334,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0034,45,4,100.0,2026-11-24
+INV00335,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0035,430,14,20.0,2026-12-11
+INV00336,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0036,64,7,50.0,2026-12-04
+INV00337,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0037,226,30,100.0,2026-12-14
+INV00338,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0038,339,4,75.0,2026-11-15
+INV00339,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0039,219,11,75.0,2026-11-21
+INV00340,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0040,69,18,30.0,2026-11-29
+INV00341,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0041,217,12,50.0,2026-11-25
+INV00342,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0042,172,7,20.0,2026-12-15
+INV00343,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0043,406,5,75.0,2026-11-29
+INV00344,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0044,228,29,100.0,2026-12-12
+INV00345,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0045,164,24,50.0,2026-11-23
+INV00346,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0046,258,6,100.0,2026-12-06
+INV00347,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0047,385,29,75.0,2026-12-09
+INV00348,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0048,92,4,20.0,2026-12-01
+INV00349,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0049,118,28,75.0,2026-12-13
+INV00350,WH007,Ahmedabad Distribution Centre,Ahmedabad,Gujarat,PROD0050,444,21,50.0,2026-11-24
+INV00351,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0001,207,22,20.0,2026-11-28
+INV00352,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0002,307,9,50.0,2026-11-18
+INV00353,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0003,110,22,30.0,2026-11-20
+INV00354,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0004,215,16,30.0,2026-12-12
+INV00355,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0005,132,25,30.0,2026-12-08
+INV00356,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0006,434,15,20.0,2026-12-04
+INV00357,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0007,313,18,50.0,2026-12-01
+INV00358,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0008,441,17,30.0,2026-11-26
+INV00359,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0009,482,2,20.0,2026-12-06
+INV00360,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0010,233,22,75.0,2026-11-29
+INV00361,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0011,240,24,75.0,2026-11-19
+INV00362,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0012,324,2,30.0,2026-12-05
+INV00363,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0013,358,2,75.0,2026-12-01
+INV00364,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0014,378,16,50.0,2026-12-11
+INV00365,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0015,479,26,100.0,2026-11-25
+INV00366,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0016,330,5,30.0,2026-12-02
+INV00367,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0017,287,29,20.0,2026-11-19
+INV00368,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0018,93,16,30.0,2026-12-06
+INV00369,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0019,114,5,50.0,2026-11-16
+INV00370,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0020,393,7,50.0,2026-11-15
+INV00371,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0021,295,28,50.0,2026-11-18
+INV00372,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0022,70,8,30.0,2026-11-25
+INV00373,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0023,312,8,30.0,2026-11-25
+INV00374,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0024,185,19,100.0,2026-12-13
+INV00375,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0025,287,20,30.0,2026-11-27
+INV00376,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0026,327,4,30.0,2026-11-24
+INV00377,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0027,349,23,100.0,2026-12-05
+INV00378,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0028,461,29,100.0,2026-12-14
+INV00379,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0029,452,27,20.0,2026-12-13
+INV00380,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0030,53,30,100.0,2026-12-07
+INV00381,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0031,363,6,100.0,2026-12-02
+INV00382,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0032,346,20,20.0,2026-11-30
+INV00383,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0033,485,20,100.0,2026-12-06
+INV00384,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0034,358,30,50.0,2026-11-30
+INV00385,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0035,155,25,75.0,2026-12-06
+INV00386,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0036,262,2,20.0,2026-12-10
+INV00387,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0037,255,13,75.0,2026-12-01
+INV00388,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0038,134,10,100.0,2026-12-11
+INV00389,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0039,190,27,50.0,2026-11-22
+INV00390,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0040,470,11,75.0,2026-12-11
+INV00391,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0041,419,11,100.0,2026-11-28
+INV00392,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0042,84,10,30.0,2026-12-01
+INV00393,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0043,92,8,75.0,2026-12-08
+INV00394,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0044,102,3,20.0,2026-12-06
+INV00395,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0045,226,27,100.0,2026-12-02
+INV00396,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0046,157,30,30.0,2026-11-19
+INV00397,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0047,197,29,100.0,2026-11-22
+INV00398,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0048,190,6,30.0,2026-11-30
+INV00399,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0049,293,14,75.0,2026-11-17
+INV00400,WH008,Bengaluru Distribution Centre,Bengaluru,Karnataka,PROD0050,187,15,20.0,2026-12-13
+INV00401,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0001,231,16,75.0,2026-11-15
+INV00402,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0002,153,6,100.0,2026-12-04
+INV00403,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0003,54,1,50.0,2026-11-30
+INV00404,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0004,335,28,75.0,2026-12-06
+INV00405,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0005,304,0,20.0,2026-12-02
+INV00406,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0006,98,28,50.0,2026-11-22
+INV00407,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0007,217,24,75.0,2026-12-04
+INV00408,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0008,53,12,20.0,2026-11-27
+INV00409,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0009,317,6,50.0,2026-11-28
+INV00410,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0010,177,2,75.0,2026-11-29
+INV00411,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0011,260,24,100.0,2026-12-07
+INV00412,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0012,452,19,100.0,2026-12-12
+INV00413,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0013,95,3,75.0,2026-12-04
+INV00414,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0014,436,10,100.0,2026-11-15
+INV00415,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0015,217,24,30.0,2026-12-09
+INV00416,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0016,338,16,75.0,2026-11-29
+INV00417,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0017,50,1,20.0,2026-12-11
+INV00418,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0018,395,10,75.0,2026-11-29
+INV00419,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0019,263,4,100.0,2026-11-17
+INV00420,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0020,293,4,50.0,2026-11-16
+INV00421,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0021,343,10,30.0,2026-12-03
+INV00422,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0022,345,23,50.0,2026-11-27
+INV00423,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0023,202,16,100.0,2026-11-28
+INV00424,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0024,280,22,100.0,2026-12-06
+INV00425,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0025,273,26,20.0,2026-12-04
+INV00426,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0026,199,21,20.0,2026-12-02
+INV00427,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0027,328,9,20.0,2026-11-26
+INV00428,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0028,272,8,100.0,2026-11-27
+INV00429,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0029,146,23,20.0,2026-11-27
+INV00430,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0030,275,5,100.0,2026-11-25
+INV00431,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0031,399,19,75.0,2026-12-11
+INV00432,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0032,450,21,30.0,2026-12-14
+INV00433,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0033,323,30,20.0,2026-12-09
+INV00434,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0034,39,14,50.0,2026-12-02
+INV00435,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0035,107,13,30.0,2026-12-02
+INV00436,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0036,286,24,100.0,2026-11-16
+INV00437,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0037,271,27,20.0,2026-11-23
+INV00438,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0038,100,16,30.0,2026-11-28
+INV00439,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0039,196,21,75.0,2026-11-29
+INV00440,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0040,222,10,30.0,2026-12-01
+INV00441,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0041,497,17,50.0,2026-11-28
+INV00442,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0042,211,21,50.0,2026-11-26
+INV00443,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0043,277,6,30.0,2026-12-07
+INV00444,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0044,315,9,30.0,2026-11-15
+INV00445,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0045,182,24,50.0,2026-11-23
+INV00446,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0046,136,22,75.0,2026-12-05
+INV00447,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0047,275,11,100.0,2026-11-16
+INV00448,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0048,437,23,50.0,2026-12-06
+INV00449,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0049,92,18,100.0,2026-12-03
+INV00450,WH009,Hyderabad Distribution Centre,Hyderabad,Telangana,PROD0050,488,12,50.0,2026-11-15
+INV00451,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0001,425,25,30.0,2026-12-06
+INV00452,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0002,51,9,20.0,2026-12-04
+INV00453,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0003,256,20,50.0,2026-11-22
+INV00454,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0004,275,6,30.0,2026-11-19
+INV00455,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0005,305,8,100.0,2026-11-23
+INV00456,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0006,169,4,20.0,2026-11-26
+INV00457,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0007,409,18,30.0,2026-12-08
+INV00458,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0008,55,21,100.0,2026-12-08
+INV00459,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0009,356,7,20.0,2026-12-12
+INV00460,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0010,241,10,75.0,2026-12-12
+INV00461,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0011,378,24,30.0,2026-12-15
+INV00462,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0012,311,29,30.0,2026-12-02
+INV00463,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0013,364,29,75.0,2026-11-30
+INV00464,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0014,363,6,50.0,2026-12-05
+INV00465,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0015,176,20,20.0,2026-11-16
+INV00466,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0016,423,2,100.0,2026-12-08
+INV00467,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0017,303,23,20.0,2026-11-16
+INV00468,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0018,119,13,30.0,2026-11-16
+INV00469,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0019,500,1,75.0,2026-11-20
+INV00470,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0020,283,5,50.0,2026-11-17
+INV00471,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0021,49,0,50.0,2026-11-27
+INV00472,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0022,338,3,50.0,2026-12-06
+INV00473,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0023,262,20,100.0,2026-11-29
+INV00474,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0024,282,28,30.0,2026-11-18
+INV00475,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0025,288,14,50.0,2026-12-09
+INV00476,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0026,444,3,50.0,2026-12-10
+INV00477,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0027,404,14,50.0,2026-11-23
+INV00478,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0028,125,0,50.0,2026-11-20
+INV00479,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0029,181,18,30.0,2026-12-10
+INV00480,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0030,342,27,75.0,2026-11-19
+INV00481,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0031,248,16,50.0,2026-12-13
+INV00482,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0032,235,21,20.0,2026-12-10
+INV00483,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0033,101,15,50.0,2026-11-16
+INV00484,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0034,157,0,50.0,2026-12-03
+INV00485,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0035,150,14,50.0,2026-11-15
+INV00486,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0036,198,9,100.0,2026-11-22
+INV00487,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0037,323,0,50.0,2026-11-25
+INV00488,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0038,214,22,30.0,2026-12-14
+INV00489,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0039,371,3,75.0,2026-12-06
+INV00490,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0040,111,12,100.0,2026-11-16
+INV00491,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0041,488,28,50.0,2026-11-23
+INV00492,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0042,90,20,50.0,2026-12-04
+INV00493,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0043,344,7,30.0,2026-11-15
+INV00494,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0044,98,15,30.0,2026-12-01
+INV00495,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0045,412,19,50.0,2026-12-02
+INV00496,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0046,389,17,75.0,2026-11-21
+INV00497,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0047,305,25,30.0,2026-11-21
+INV00498,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0048,156,21,100.0,2026-11-18
+INV00499,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0049,433,2,100.0,2026-12-01
+INV00500,WH010,Chennai Distribution Centre,Chennai,Tamil Nadu,PROD0050,300,22,50.0,2026-12-13
